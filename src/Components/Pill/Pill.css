@@ -4,6 +4,7 @@
     align-items: center;
     width: fit-content;
     height: 20px;
+    white-space: nowrap;
     padding: 12px 15px;
     border: var(--border);
     border-radius: 25px;

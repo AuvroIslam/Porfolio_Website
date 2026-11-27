@@ -93,7 +93,8 @@ function App(card) {
         description: "A comprehensive financial wellness app designed to help users manage budgets, track expenses, and build healthy financial habits with intuitive tracking and insightful analytics.",
         technologies: ["React Native", "Expo", "TypeScript", "Firebase"],
         github: "https://github.com/AuvroIslam/BalanceLoop",
-        live: "https://drive.google.com/file/d/184Y3LJa_1tMa0vncC13K2szM3UJTlQw8/view?usp=drive_link"
+        live: "https://play.google.com/store/apps/details?id=com.balanceloop.app&hl=en",
+        video: "https://www.facebook.com/share/v/19eBZNqiBT/"
       },
       {
         category: "Mobile Apps",
@@ -101,9 +102,18 @@ function App(card) {
         description: "A powerful to-do list application with widget support for quick task management directly from your home screen. Features priority management, categories, and seamless synchronization.",
         technologies: ["React Native", "Expo", "TypeScript"],
         github: "https://github.com/AuvroIslam/ToDoWidgets",
-        live: "https://drive.google.com/file/d/1E-IghQB3M-tJGF-fLBMyRovRHRBxxQQ1/view?usp=sharing"
+        live: "https://play.google.com/store/apps/details?id=com.auvro.todowidget&hl=en"
       },
       // AI/ML
+      {
+        category: "AI/ML",
+        title: "Zuko",
+        description: "A privacy firewall and guardian for AI agents. Masks your secrets before they leave your PC, enforces your rules on every action an agent takes, and explains risky permissions in plain English. Champion of Cyber AI Hackathon 2026.",
+        technologies: ["Rust", "Tauri", "TypeScript", "AI Security"],
+        github: "https://github.com/AuvroIslam/Zuko",
+        live: "https://zuko-lovat.vercel.app",
+        video: "https://youtu.be/jKiPvthC6DM"
+      },
       {
         category: "AI/ML",
         title: "Aster",
@@ -195,6 +205,10 @@ function App(card) {
       }
     ],
     international: [
+      {
+        title: "Champion",
+        event: "Cyber AI Hackathon 2026 - University of Derby, UK"
+      },
       {
         title: "2nd Runners-Up",
         event: "NioHack 2026, NioGraph Inc, American Society For Engineers LLC"

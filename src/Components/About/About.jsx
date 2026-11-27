@@ -12,7 +12,7 @@ function About() {
       <div className="about-description">
         <Education />
         <Interests interests={["Web Development", "Data Science", "Unity Game Development", "Mobile Development", "Machine Learning", "Data Visualization", "React Native", "Deep Learning"]} />
-        <Hobbies hobbies={["Playing Video Games", "Watching Movies", "Watching TV Shows", "Coding", "Building Interactive Websites", "Learning New Technologies"]} />
+        <Hobbies hobbies={["Playing Video Games", "Watching Movies", "Watching TV Shows", "Animes", "Playing Chess", "Philosophy", "Reading Books", "Manga/Webtoon"]} />
       </div>
     </div>
   );

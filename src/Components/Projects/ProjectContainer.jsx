@@ -14,6 +14,7 @@ import toDoWidgetsImage from './TodoWidget.png'
 import wasteRecognizerImage from './waste_recognition.jpg'
 import olympicGdpImage from './olympic_gdp_chart.png'
 import asterImage from './aster.png'
+import zukoImage from './zuko.png'
 
 function ProjectContainer( { project } ) {
   const imageMap = {
@@ -28,13 +29,17 @@ function ProjectContainer( { project } ) {
     'ToDoWidgets': toDoWidgetsImage,
     'Waste Recognizer': wasteRecognizerImage,
     'Olympic vs GDP': olympicGdpImage,
-    'Aster': asterImage
+    'Aster': asterImage,
+    'Zuko': zukoImage
   };
+
+  const imageSrc = imageMap[project.title] || 'https://placehold.co/350x230';
 
   return (
     <div className="project-container">
       <div className="project-image">
-        <img src={imageMap[project.title] || 'https://placehold.co/350x230'} alt={project.title} />
+        <img className="backdrop" src={imageSrc} alt="" aria-hidden="true" />
+        <img src={imageSrc} alt={project.title} />
       </div>
       <div className='content'>
       <div className="title-row">
@@ -54,7 +59,7 @@ function ProjectContainer( { project } ) {
       <div className="project-links">
         {project.github && <a className="p-link" href={project.github} target="_blank" rel="noreferrer">GitHub</a>}
         {project.apk && <a className="p-link" href={project.apk} target="_blank" rel="noreferrer">APK</a>}
-        {project.live && <a className="p-link" href={project.live} target="_blank" rel="noreferrer">Live Demo</a>}
+        {project.live && <a className="p-link" href={project.live} target="_blank" rel="noreferrer">{project.live.includes('play.google.com') ? 'Play Store' : 'Live Demo'}</a>}
         {project.link && !project.github && !project.live && <a className="p-link" href={project.link} target="_blank" rel="noreferrer">View Project</a>}
       </div>
     </div>
