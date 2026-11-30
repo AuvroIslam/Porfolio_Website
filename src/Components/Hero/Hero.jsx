@@ -9,7 +9,7 @@ function Hero({
   description = "A software developer with a passion for creating web applications. I have experience working with JavaScript, React, and Node.js. I am currently seeking new opportunities to grow my skills and contribute to a team.",
   email = "johndoe@mail.com",
   mobile = "+ 123-456-7890",
-  linkedin = "https://linkedin.com/in/johndoe",
+  linkedin = "https://www.linkedin.com/in/oitijya-islam-auvro",
   github = "https://github.com/johndoe",
   resume = "https://resume.com",
 }) {

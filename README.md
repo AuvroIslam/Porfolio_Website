@@ -25,27 +25,32 @@ React Native and Expo application that connects users based on their favorite TV
 - **Tech Stack:** React Native, Expo, TypeScript
 - **Links:** [GitHub](https://github.com/AuvroIslam/Mio-typeScript-) | [Google Play](https://play.google.com/store/apps/details?id=com.mioapp.social&hl=en) | [Promo Video](https://www.facebook.com/watch/?v=1234744761338742)
 
-### 2. **Shop Circuit**
+### 2. **DeenQuest**
+A Duolingo-style mobile and web app for building a daily Quran habit. Features guided recitation lessons, streak recovery, mood-based ayahs, and full Quran.com sync via OAuth2.
+- **Tech Stack:** React Native, Expo, TypeScript, Next.js, Firebase
+- **Links:** [GitHub](https://github.com/AuvroIslam/DeenQuest) | [Download](https://drive.google.com/file/d/1LIcEjyoXZfXS4v_8woIZR5KfaGSR1Nkt/view?usp=sharing)
+
+### 3. **Shop Circuit**
 An ecommerce website with admin panel and SSLCommerz integrated.
 - **Tech Stack:** Frontend: React, React Router, Tailwind CSS, Firebase SDK | Backend: Node.js, Express
 - **Links:** [Live Demo](https://www.shopcircuit.me/)
 
-### 3. **Waste Recognition Model**
+### 4. **Waste Recognition Model**
 Deep learning model for waste classification using Fast.ai and Hugging Face, deployed with a web interface.
 - **Tech Stack:** Python, Fast.ai, Hugging Face, HTML, CSS, JavaScript
 - **Links:** [GitHub](https://github.com/AuvroIslam/wasteRecognizer) | [Live Demo](https://auvroislam.github.io/wasteRecognizer/)
 
-### 4. **FrostByte Logistics Platform**
+### 5. **FrostByte Logistics Platform**
 Designed and built a cloud-native logistics platform using a microservices architecture and DevOps workflows. Implemented service health monitoring, observability-focused dashboards, and reliable deployment practices to support scalability and operational stability.
 - **Tech Stack:** Microservices, DevOps, Cloud-Native, CI/CD
 - **Links:** [GitHub](https://github.com/Nafiz001/logarithm-warehouse) | [Live Demo](http://40.81.240.99/)
 
-### 5. **GDP vs. Olympic Performance**
+### 6. **GDP vs. Olympic Performance**
 Data visualization project exploring the correlation between GDP and Olympic achievements using Tableau Dashboards and React.
 - **Tech Stack:** React, Tableau, Data Visualization
 - **Links:** [GitHub](https://github.com/AuvroIslam/Olympic_vs_Gdp) | [Live Demo](https://olympic-vs-gdp-website.vercel.app)
 
-### 6. **3Knot3**
+### 7. **3Knot3**
 Top-down 3D action game inspired by the 7 Bir Sreshtho (heroes) from the 1971 Bangladesh Liberation War.
 - **Tech Stack:** Unity, C#, Game Development
 - **Links:** [GitHub](https://github.com/Learnathon-By-Geeky-Solutions/studio71) | [Play Online](https://studio-71.itch.io/echoes-of-71) | [Promo Video](https://www.facebook.com/share/v/1CdAbhr8m9/)
@@ -152,7 +157,7 @@ To customize the portfolio with your own information:
 
 ## 🔗 Connect With Me
 
-- **LinkedIn:** [Oitijya Islam Auvro](https://www.linkedin.com/in/oitijya-islam-auvro-a252a5325/)
+- **LinkedIn:** [Oitijya Islam Auvro](https://www.linkedin.com/in/oitijya-islam-auvro)
 - **GitHub:** [@AuvroIslam](https://github.com/AuvroIslam)
 - **Email:** oitijya2002@gmail.com
 - **Phone:** 01575094617

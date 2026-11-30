@@ -35,7 +35,7 @@ function App(card) {
     description: "I am a fourth-year Computer Science and Engineering student at KUET, passionate about mobile app development, AI, and DevOps. I love building impactful mobile applications, integrating intelligent AI features, and creating scalable, automated deployment workflows using modern cloud technologies.",
     email: "oitijya2002@gmail.com",
     mobile: "01575094617",
-    linkedin: "https://www.linkedin.com/in/oitijya-islam-auvro-a252a5325/",
+    linkedin: "https://www.linkedin.com/in/oitijya-islam-auvro",
     github: "https://github.com/AuvroIslam",
     resume: "/OitijyaCv.pdf"
   };
@@ -55,20 +55,20 @@ function App(card) {
       // Mobile Apps
       {
         category: "Mobile Apps",
-        title: "DeenQuest",
-        description: "A Duolingo-style mobile and web app for building a daily Quran habit. Features guided recitation lessons, streak recovery, mood-based ayahs, and full Quran.com sync via OAuth2.",
-        technologies: ["React Native", "Expo", "TypeScript", "Next.js", "Firebase"],
-        github: "https://github.com/AuvroIslam/DeenQuest",
-        live: "https://drive.google.com/file/d/1LIcEjyoXZfXS4v_8woIZR5KfaGSR1Nkt/view?usp=sharing"
-      },
-      {
-        category: "Mobile Apps",
         title: "Mio",
         description: "Created a React Native and Expo application that connects users based on their favorite Anime and K-dramas. Facilitates connections among entertainment enthusiasts and helps them discover like-minded individuals. Achieved 10,000+ downloads on Play Store.",
         technologies: ["React Native", "Expo", "TypeScript"],
         github: "https://github.com/AuvroIslam/Mio-typeScript-",
         live: "https://play.google.com/store/apps/details?id=com.mioapp.social&hl=en",
         video: "https://www.facebook.com/watch/?v=1234744761338742"
+      },
+      {
+        category: "Mobile Apps",
+        title: "DeenQuest",
+        description: "A Duolingo-style mobile and web app for building a daily Quran habit. Features guided recitation lessons, streak recovery, mood-based ayahs, and full Quran.com sync via OAuth2.",
+        technologies: ["React Native", "Expo", "TypeScript", "Next.js", "Firebase"],
+        github: "https://github.com/AuvroIslam/DeenQuest",
+        live: "https://drive.google.com/file/d/1LIcEjyoXZfXS4v_8woIZR5KfaGSR1Nkt/view?usp=sharing"
       },
       {
         category: "Mobile Apps",
