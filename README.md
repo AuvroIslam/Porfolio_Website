@@ -23,7 +23,7 @@ I'm a third-year Computer Science and Engineering student at Khulna University o
 ### 1. **Mio** 
 React Native and Expo application that connects users based on their favorite TV shows and movies. Facilitates connections among entertainment enthusiasts.
 - **Tech Stack:** React Native, Expo, TypeScript
-- **Links:** [GitHub](https://github.com/AuvroIslam/Mio-typeScript-) | [Google Play](https://play.google.com/store/apps/details?id=com.mioapp.social&hl=en) | [Promo Video](https://www.facebook.com/watch/?v=1234744761338742)
+- **Links:** [GitHub](https://github.com/AuvroIslam/Mio-typeScript-) | [Google Play](https://play.google.com/store/apps/details?id=com.mioapp.social&hl=en) | [Promo Video](https://www.youtube.com/watch?v=dRRjC9dXCak)
 
 ### 2. **DeenQuest**
 A Duolingo-style mobile and web app for building a daily Quran habit. Features guided recitation lessons, streak recovery, mood-based ayahs, and full Quran.com sync via OAuth2.

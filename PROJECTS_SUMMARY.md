@@ -8,7 +8,7 @@ Overall, Mio demonstrates cross-platform mobile development, real-world product 
 
 - GitHub: https://github.com/AuvroIslam/Mio-typeScript-
 - Live: https://play.google.com/store/apps/details?id=com.mioapp.social&hl=en
-- Video: https://www.facebook.com/watch/?v=1234744761338742
+- Video: https://www.youtube.com/watch?v=dRRjC9dXCak
 
 ## 2) DeenQuest
 DeenQuest is a Duolingo-style mobile and web app that helps people build a consistent daily Quran habit.
@@ -35,7 +35,7 @@ The project highlights gameplay system design, balancing mechanics, and end-to-e
 
 - GitHub: https://github.com/AuvroIslam/BloodShot
 - Live: https://auvro-islam.itch.io/bloodshot
-- Video: https://youtu.be/bQRioChJImM?si=CB3LfQxl1ddhc8Q5
+- Video: https://youtu.be/DERO0YWrL9A
 
 ## 5) FrostByte Logistics Platform
 FrostByte Logistics Platform is a cloud-native system engineered using a microservices architecture and DevOps workflows.
@@ -72,4 +72,4 @@ The project represents creative game direction, technical implementation, and cu
 
 - GitHub: https://github.com/Learnathon-By-Geeky-Solutions/studio71
 - Live: https://studio-71.itch.io/echoes-of-71
-- Video: https://www.facebook.com/share/v/1CdAbhr8m9/
+- Video: https://youtu.be/olE9FwExqDI

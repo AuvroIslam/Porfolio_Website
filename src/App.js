@@ -60,7 +60,7 @@ function App(card) {
         technologies: ["React Native", "Expo", "TypeScript"],
         github: "https://github.com/AuvroIslam/Mio-typeScript-",
         live: "https://play.google.com/store/apps/details?id=com.mioapp.social&hl=en",
-        video: "https://www.facebook.com/watch/?v=1234744761338742"
+        video: "https://www.youtube.com/watch?v=dRRjC9dXCak"
       },
       {
         category: "Mobile Apps",
@@ -164,7 +164,7 @@ function App(card) {
         technologies: ["Unity", "C#", "Game Development"],
         github: "https://github.com/AuvroIslam/BloodShot",
         live: "https://auvro-islam.itch.io/bloodshot",
-        video: "https://youtu.be/bQRioChJImM?si=CB3LfQxl1ddhc8Q5"
+        video: "https://youtu.be/DERO0YWrL9A"
       },
       {
         category: "Games",
@@ -173,7 +173,7 @@ function App(card) {
         technologies: ["Unity", "C#", "Game Development"],
         github: "https://github.com/Learnathon-By-Geeky-Solutions/studio71",
         live: "https://studio-71.itch.io/echoes-of-71",
-        video: "https://www.facebook.com/share/v/1CdAbhr8m9/"
+        video: "https://youtu.be/olE9FwExqDI"
       }
     ]
   };
