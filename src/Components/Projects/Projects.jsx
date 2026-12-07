@@ -55,7 +55,7 @@ function Projects({ projects = [] }) {
     return acc
   }, {})
 
-  const categoryOrder = ['Mobile Apps', 'AI/ML', 'DevOps', 'Games', 'Other']
+  const categoryOrder = ['Mobile Apps', 'Web Apps', 'AI/ML', 'DevOps', 'Games', 'Other']
   const sortedCategories = categoryOrder.filter(cat => groupedProjects[cat])
 
   return (

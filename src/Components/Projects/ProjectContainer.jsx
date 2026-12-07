@@ -15,6 +15,8 @@ import wasteRecognizerImage from './waste_recognition.jpg'
 import olympicGdpImage from './olympic_gdp_chart.png'
 import asterImage from './aster.png'
 import zukoImage from './zuko.png'
+import peakChessWebImage from './PeakChessWebsite.png'
+import peakChessMobileImage from './PeakChessMobile.png'
 
 function ProjectContainer( { project } ) {
   const imageMap = {
@@ -30,7 +32,9 @@ function ProjectContainer( { project } ) {
     'Waste Recognizer': wasteRecognizerImage,
     'Olympic vs GDP': olympicGdpImage,
     'Aster': asterImage,
-    'Zuko': zukoImage
+    'Zuko': zukoImage,
+    'PeakChess': peakChessWebImage,
+    'PeakChess Mobile': peakChessMobileImage
   };
 
   const imageSrc = imageMap[project.title] || 'https://placehold.co/350x230';

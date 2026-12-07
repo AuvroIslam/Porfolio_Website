@@ -64,6 +64,15 @@ function App(card) {
       },
       {
         category: "Mobile Apps",
+        title: "PeakChess Mobile",
+        description: "The PeakChess Android app: ranked 1v1 puzzle battles, solo puzzle runs, the leaderboard and an opening trainer on your phone. Shares accounts and ratings with peakchess.tech, so your PLO, match history and settings follow you between web and app.",
+        technologies: ["React Native", "Expo", "TypeScript", "Firebase", "WebSockets"],
+        github: "https://github.com/AuvroIslam/PeakChessMobile",
+        apk: "https://github.com/AuvroIslam/PeakChessMobile/releases",
+        video: "https://youtu.be/G-KSoxXA0Us"
+      },
+      {
+        category: "Mobile Apps",
         title: "DeenQuest",
         description: "A Duolingo-style mobile and web app for building a daily Quran habit. Features guided recitation lessons, streak recovery, mood-based ayahs, and full Quran.com sync via OAuth2.",
         technologies: ["React Native", "Expo", "TypeScript", "Next.js", "Firebase"],
@@ -103,6 +112,16 @@ function App(card) {
         technologies: ["React Native", "Expo", "TypeScript"],
         github: "https://github.com/AuvroIslam/ToDoWidgets",
         live: "https://play.google.com/store/apps/details?id=com.auvro.todowidget&hl=en"
+      },
+      // Web Apps
+      {
+        category: "Web Apps",
+        title: "PeakChess",
+        description: "A chess puzzle site where you race other players in ranked 1v1 puzzle battles and climb a Glicko-2 leaderboard. Also has solo puzzle runs, Stockfish game review for Chess.com and Lichess games, opening and endgame trainers, and an AI coach.",
+        technologies: ["React", "TypeScript", "Node.js", "Firebase", "WebSockets", "Stockfish", "Claude API"],
+        github: "https://github.com/AuvroIslam/PeakChessWebsite",
+        live: "https://peakchess.tech",
+        video: "https://youtu.be/G-KSoxXA0Us"
       },
       // AI/ML
       {
