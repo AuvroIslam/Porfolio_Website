@@ -47,7 +47,8 @@ function App(card) {
     databases: ["MongoDB", "MySQL", "PostgreSQL"],
     tools: ["Git", "Android Studio", "Tableau Public", "VS Code"],
     app_development: ["React Native (Expo)", "Android Studio"],
-    data_science: ["Pandas", "Matplotlib", "Fast.ai", "Selenium"]
+    data_science: ["Pandas", "Matplotlib", "Fast.ai", "Selenium"],
+    cloud: ["AWS", "Google Cloud", "Azure", "Netlify", "VPS (RackNerd)"]
   };
 
   const projectsProps = {
@@ -113,9 +114,9 @@ function App(card) {
         github: "https://github.com/AuvroIslam/ToDoWidgets",
         live: "https://play.google.com/store/apps/details?id=com.auvro.todowidget&hl=en"
       },
-      // Web Apps
+      // AI/ML
       {
-        category: "Web Apps",
+        category: "AI/ML",
         title: "PeakChess",
         description: "A chess puzzle site where you race other players in ranked 1v1 puzzle battles and climb a Glicko-2 leaderboard. Also has solo puzzle runs, Stockfish game review for Chess.com and Lichess games, opening and endgame trainers, and an AI coach.",
         technologies: ["React", "TypeScript", "Node.js", "Firebase", "WebSockets", "Stockfish", "Claude API"],
@@ -123,7 +124,6 @@ function App(card) {
         live: "https://peakchess.tech",
         video: "https://youtu.be/G-KSoxXA0Us"
       },
-      // AI/ML
       {
         category: "AI/ML",
         title: "Zuko",
@@ -137,7 +137,7 @@ function App(card) {
         category: "AI/ML",
         title: "Aster",
         description: "Aster describes what a lecture video shows but never says, so blind and low-vision students can follow it. Uses AI to generate descriptive audio for visual content in educational videos.",
-        technologies: ["AI", "Computer Vision", "Audio Generation"],
+        technologies: ["AI", "Computer Vision", "Audio Generation", "VPS (RackNerd)"],
         github: "https://github.com/AuvroIslam/Aster",
         live: "https://aster-coral.vercel.app",
         video: "https://youtu.be/ANY_swvypIY?si=JPqXLE1sVyfDoKM"
